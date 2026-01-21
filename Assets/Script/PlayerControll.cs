@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.Animations;
+using UnityEngine.Rendering;
 
 public class PlayerControll : MonoBehaviour
 {
@@ -53,6 +54,11 @@ public class PlayerControll : MonoBehaviour
     {
         Look();
         Move();
+
+        if(Input.GetKey(KeyCode.E))
+        {
+            TryUseRescue();
+        }
     }
 
     // プレイヤー視点
@@ -123,5 +129,23 @@ public class PlayerControll : MonoBehaviour
    public void ResetVelocity()
     {
         velocity = Vector3.zero;
+    }
+
+    void TryUseRescue()
+    {
+        if (!RescueManager.Instance.CanUse()) return;
+
+        Debug.Log("PushE");
+        Ray ray = new Ray(transform.position, Vector3.down);
+
+        if(Physics.Raycast(ray,out RaycastHit hit,2f))
+        {
+            VanishFloorGroup group = hit.collider.GetComponentInParent<VanishFloorGroup>();
+
+            if(group != null)
+            {
+                RescueManager.Instance.UseRescue(group);
+            }
+        }
     }
 }
