@@ -11,11 +11,14 @@ public class RescueManager : MonoBehaviour
     public float showTime = 5f;
 
     private int currentUseCount;
+    [SerializeField] private RescueUI rescueUI;
 
     private void Awake()
     {
         Instance = this;
         currentUseCount = maxUseCount;
+
+        rescueUI.UpdateUI(currentUseCount);
     }
 
     public bool CanUse()
@@ -26,6 +29,7 @@ public class RescueManager : MonoBehaviour
         if (!CanUse()) return;
 
         currentUseCount--;
+        rescueUI.UpdateUI(currentUseCount);
         StartCoroutine(ShowTemporarily(group));
     }
 
@@ -39,6 +43,7 @@ public class RescueManager : MonoBehaviour
     public void ResetCount()
     {
         currentUseCount = maxUseCount;
+        rescueUI.UpdateUI(currentUseCount);
     }
 
     public int GetRemainCount()

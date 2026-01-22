@@ -55,7 +55,7 @@ public class PlayerControll : MonoBehaviour
         Look();
         Move();
 
-        if(Input.GetKey(KeyCode.E))
+        if(Input.GetKeyDown(KeyCode.E))
         {
             TryUseRescue();
         }
