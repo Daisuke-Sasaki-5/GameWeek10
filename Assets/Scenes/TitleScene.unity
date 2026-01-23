@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 369b9ebe3a62b904dbc19bd332b44086, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -133,7 +133,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4150165583347655940, guid: 183cd55c99ccb354b943f54f776cd6ee, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5527213814734169921, guid: 183cd55c99ccb354b943f54f776cd6ee, type: 3}
       propertyPath: m_Pivot.x
@@ -614,6 +614,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnClickStart
       objectReference: {fileID: 0}
+    - target: {fileID: 2730963143845945580, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 975ac3ee643b94f43b4dd353d9a812d9, type: 3}
     - target: {fileID: 4373619266241132309, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -693,6 +697,14 @@ PrefabInstance:
     - target: {fileID: 4373619266241132309, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4963456452953950205, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4963456452953950205, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -211
       objectReference: {fileID: 0}
     - target: {fileID: 6225698907479161120, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
