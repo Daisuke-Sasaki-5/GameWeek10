@@ -9,7 +9,6 @@ using JetBrains.Annotations;
 public class TitleManager : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI starttext;
-    [SerializeField] private GameObject Tutorial;
     private bool isLoading = false;
 
     void Start()
@@ -42,22 +41,6 @@ public class TitleManager : MonoBehaviour
         if(isLoading)return;
         isLoading = true;
         FadeManager.instance.FadeToScene("GameScene");
-    }
-
-    /// <summary>
-    /// チュートリアルを表示
-    /// </summary>
-    public void OnClickTutorial()
-    {
-        Tutorial.SetActive(true);
-    }
-
-    /// <summary>
-    /// チュートリアルを閉じる
-    /// </summary>
-    public void OnClickBack()
-    {
-        Tutorial.SetActive(false);
     }
 
     /// <summary>

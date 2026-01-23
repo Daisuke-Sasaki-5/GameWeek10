@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FadeCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 4150165583347655940, guid: 183cd55c99ccb354b943f54f776cd6ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5527213814734169921, guid: 183cd55c99ccb354b943f54f776cd6ee, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -690,16 +694,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6225698907479161120, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1600665346}
+    - target: {fileID: 6225698907479161120, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnExitGame
+      objectReference: {fileID: 0}
+    - target: {fileID: 8942240722336870304, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -95
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 7030513081965744732, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
+    - {fileID: 6921943972222232628, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
---- !u!1 &1123300133 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7030513081965744732, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
-  m_PrefabInstance: {fileID: 1123300132}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1123300134 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7614185782444843482, guid: a684ec47fc1fb2345ad39886b61bbabb, type: 3}
@@ -741,7 +754,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   starttext: {fileID: 1123300134}
-  Tutorial: {fileID: 1123300133}
 --- !u!4 &1600665347
 Transform:
   m_ObjectHideFlags: 0
